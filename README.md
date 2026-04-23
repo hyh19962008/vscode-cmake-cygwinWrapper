@@ -9,3 +9,4 @@ put cygcmake.exe and cygctest.exe into any directory in %PATH%, then edit your `
     "cmake.ctestPath": "cygctest"
 }
 ```
+If your cygwin is not installed in "C:\\cygwin64\\bin", you need to modify the path in cpp files and recompile.
